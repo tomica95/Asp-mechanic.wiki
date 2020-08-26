@@ -20,7 +20,7 @@
 * Api layer - contains Controller which execute commands and queries based on ther implementation. Also controllers return appropriate status codes for each operation
 
 ## Information and implementation
-* Code First approach in EntityFramework ![Diagram of DataBase](https://i.postimg.cc/TwJSSKLJ/baza.png)
+* Code First approach in EntityFramework 
 * Dto - is used for transferring objects between server and client side
 * Automapping Entity and Dto classes
 * DependencyInjection packages and container
@@ -31,3 +31,4 @@
 * Granulation of privileges are in UserUseCases table. According to this fact each user is connected with each command/query
 * Logs every action of the user in system. Actions are tracked and recorded in database with the most important information like(id,name,action)
  
+![Diagram of DataBase](https://i.postimg.cc/zGYCL0P3/baza.png)
