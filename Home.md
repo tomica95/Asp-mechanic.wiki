@@ -30,4 +30,4 @@
 * Each time when manager registers user, Welcome EMAIL is sent to the user
 * Granulation of privileges are in UserUseCases table. According to this fact each user is connected with each command/query
 * Logs every action of the user in system. Actions are tracked and recorded in database with the most important information like(id,name,action)
-![Diagram of DataBase](https://i.postimg.cc/bv7DMJcr/baza.png)
+![Diagram of DataBase](https://i.postimg.cc/rp1MVFRK/baza.png)
